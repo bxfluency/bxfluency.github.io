@@ -1,6 +1,6 @@
 {
-  "name": "Stimulus Studio · BX Fluency",
-  "short_name": "Stimulus Studio",
+  "name": "Stimuli Studio · BX Fluency",
+  "short_name": "Stimuli Studio",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

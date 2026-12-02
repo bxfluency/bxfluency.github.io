@@ -1,4 +1,4 @@
-/* Stimulus Studio offline support: keeps the app and its fonts on this device so it opens with no internet.
+/* Stimuli Studio offline support: keeps the app and its fonts on this device so it opens with no internet.
    The app page is checked for updates every time it opens with internet. */
 const CACHE = "ss-shell-v1";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon-180.png", "./icon-192.png", "./icon-512.png"];

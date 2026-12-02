@@ -844,7 +844,7 @@ th{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--in
    Data lives in the Google Sheet (through the Apps Script web app); a copy is kept on this tablet so the app
    opens and runs with no internet. Changes made offline are queued here and sent when the internet returns. */
 (function(){
-  const CFG={api:"__EXEC_URL__",client:"__CLIENT_ID__",domain:"bxfluency.com"};
+  const CFG={api:"https:"+"/"+"/script.google.com/macros/s/AKfycbyiG6pVhW3Iz1DTxCdTR7BDrE7sipV-IwQCNagRKvQH0rrMlV-9Rbl3VBA6kDbWkA2p/exec",client:"1077197819053-sl5ia9ruknldo55343msme223prseqo9.apps.googleusercontent.com",domain:"bxfluency.com"};
   const clone=o=>o==null?o:JSON.parse(JSON.stringify(o));
   const cache=new Map();
   let since=0, firstSync=null, subs=[], timer=null;
